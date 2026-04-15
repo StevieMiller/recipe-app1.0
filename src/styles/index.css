@@ -1,0 +1,58 @@
+body {
+  background-color: #1d2d44;
+  font-family: 'Open Sans', sans-serif;
+  color: #f0ebd8;
+  font-weight: 600;
+}
+
+.btn {
+  background-color: #748cab;
+  color: #f0ebd8;
+  border-color: #3e5c76;
+}
+
+.btn:hover {
+  background-color: #3e5c76;
+  color: #f0ebd8;
+  border-color: #748cab;
+}
+
+.btn:active {
+  box-shadow: 0 0 0 0.2rem rgba(116, 140, 171, 0.5);
+  background-color: #748cab !important;
+  border-color: #3e5c76 !important;
+}
+
+.delete-btn {
+  background-color: #e63946;
+  color: #f0ebd8;
+  border-color: #a4161a;
+  font-weight: 600;
+}
+
+.clear-btn {
+  background-color: #ced4da;
+  color: #1d2d44;
+  border-color: #3e5c76;
+}
+
+.recipe-card {
+  font-weight: 400;
+}
+
+.card-title {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.random-pick {
+  background-color: #3e5c76;
+  color: #f0ebd8;
+  border-color: #748cab;
+  font-weight: 400;
+}
+
+/* .card {
+  background-color: #faedcd;
+  color: #1d2d44;
+} */
